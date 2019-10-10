@@ -2,8 +2,11 @@ Ted:
      Liked: that we got the posting functionality in.
      Disliked: Not enough documentation. Use a different messaging system
      What we could do better: Shorter deadlines.
+
 Zach:
+
       Liked: Liked the communication
+
       Disliked: We should have better documentation.
       What we could do better: More deadlines. Shorter deadlines. Use the wiki
 Jacob: 
