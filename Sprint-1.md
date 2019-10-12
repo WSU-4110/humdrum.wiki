@@ -24,3 +24,8 @@ Jacob:
 * created table for usernames and passwords
 * Restructured several files to ensure users are brought to the correct page for log-in.
 * bug fixes and code cleanup.
+
+Sathvik:
+* Created Star rating for music reviews
+* Created table to store ratings
+* Embedded star icons from fontawesome.com to work with the rating.
