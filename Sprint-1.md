@@ -18,3 +18,9 @@ Zach:
 * Database integration
 * Database creation
 * Local server setup
+
+Jacob: 
+* Implemented log-in feature
+* created table for usernames and passwords
+* Restructured several files to ensure users are brought to the correct page for log-in.
+* bug fixes and code cleanup.
