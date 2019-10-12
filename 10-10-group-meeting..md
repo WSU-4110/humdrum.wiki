@@ -17,7 +17,7 @@ Zach:
 
 
 
-Sahtvik:
+Sathvik:
 
 -Finish integrating reviews and average reviews into home page and timeline.
 
