@@ -12,3 +12,9 @@ Ted:
 * Formatted Timeline & Posts
 * Implemented YouTube Embedding
 * Converted Pages to PHP & Re-linked Nav-Bar
+
+Zach: 
+* Implemented Search Bar
+* Database integration
+* Database creation
+* Local server setup
