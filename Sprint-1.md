@@ -1,6 +1,9 @@
 
 Scott: 
-* Posting functionality.
+* Added ability to add posts.
+* Worked on figuring out the initial technology
+* Secured home page so that you can't go to it without logging in
+* Connected search bar to posting 
 
 ***
 
