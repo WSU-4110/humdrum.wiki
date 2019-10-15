@@ -9,6 +9,7 @@ Zach:
       Disliked: We should have better documentation.
       What we could do better: More deadlines. Shorter deadlines. Use the wiki
 
+
 Jacob: 
       Liked: Cross feature cooperation. Helping each other out
       Disliked: Too much procrastination
