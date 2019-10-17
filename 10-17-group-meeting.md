@@ -16,7 +16,7 @@ search and add directly from spotify.
 
 Ted: 
 
-Design profile page. (3-column design: Timeline, notifications, info.)
+Design profile page. (2-column design: Timeline, info.)
 
 -Display all posts by user on profile page (from database).
 
