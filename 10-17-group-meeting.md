@@ -38,14 +38,14 @@ Follower/following list.
 
 -Timeline of followed profiles.
 
+add searching for people and posts
+
 <br>
 
 Sathvik:
 
 Trending page.
 
--based on posts made within the last few days
+-based on posts made within the last few days.
 
 -Hashtags.
-
--
