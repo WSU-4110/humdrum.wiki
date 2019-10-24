@@ -6,3 +6,4 @@ _Discussion points_
 * Trending page design
 * Follower/Following feature
 * My Profile page design
+* Comments, Likes, @'s feature
