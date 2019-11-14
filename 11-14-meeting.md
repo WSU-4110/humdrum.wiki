@@ -1,0 +1,8 @@
+*Schedule project workshop for saturday 11/16 at 9:30 pm to work on final project and presentation.
+
+* Add Likes and implement privacy features (Jacob)
+
+*Work on unit testing assignment due next week.
+
+*idea to display view post/comments page on an overlay and change the formatting. (Ted)
+
