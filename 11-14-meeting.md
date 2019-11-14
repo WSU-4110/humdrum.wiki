@@ -14,3 +14,7 @@
 
 * Zach is looking up stuff for the php thing.
 
+* Ted added utility folder for project.
+
+* Scott currently working on dropdown search bar functionality.
+
