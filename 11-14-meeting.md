@@ -6,3 +6,11 @@
 
 * idea to display view post/comments page on an overlay and change the formatting. (Ted)
 
+* Get user data from spotify (Scott)
+
+* Notifications and improve star rating (Sathvik)
+
+* Implement Playlists (Zach)
+
+* Zach is looking up stuff for the php thing.
+
