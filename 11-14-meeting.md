@@ -22,5 +22,5 @@
 
 * Scott currently working on dropdown search bar functionality.
 
-
+* Restructure database to be more expandable and flexible (follower/following, user/pass...)
 
