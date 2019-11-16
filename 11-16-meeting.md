@@ -1,9 +1,9 @@
 **Topics:**
 
 **Updates on sprint 3 features.**
-_- profile picture upload file type_
-_- genre tagging_
-_- playlist implementation through simplespotifyapp.php_
+* profile picture upload file type_
+* genre tagging_
+* playlist implementation through simplespotifyapp.php_
 
 **Support for wamp installation.**
 
